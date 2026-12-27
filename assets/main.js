@@ -1,7 +1,20 @@
 const menuBtn = document.getElementById('menu-btn');
 const mobileMenu = document.getElementById('mobile-menu');
 const navLinks = document.querySelectorAll('a.nav-link');
-const sections = ['home', 'about', 'experience', 'projects', 'skills', 'contact'].map(id => document.getElementById(id));
+const sections = [
+  'home',
+  'about',
+  'education',
+  'projects',
+  'qualifications',
+  'achievements',
+  'leadership',
+  'sports',
+  'skills',
+  'hobbies',
+  'cv',
+  'contact'
+].map(id => document.getElementById(id));
 
 const CONTACT_EMAIL = '__CONTACT_EMAIL__';
 
